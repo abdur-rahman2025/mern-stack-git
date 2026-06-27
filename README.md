@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Md. Abdur Rahman</h1>
+<h1 align="center">Hi 👋, I'm Md. Abdur Rahman Sourov</h1>
 <h3 align="center">A passionate frontend developer from Bangladesh</h3>
 
 - 🔭 I’m currently working on [Lakshmipur DC Office](https://lakshmipur.gov.bd/)
